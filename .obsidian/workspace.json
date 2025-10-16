@@ -4,17 +4,31 @@
     "type": "split",
     "children": [
       {
-        "id": "b90ef7dabdd47732",
+        "id": "a90dc620e0be42a3",
         "type": "tabs",
         "children": [
           {
-            "id": "c2563c038f1f7763",
+            "id": "41b29cad1e6d4125",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Building Screens with Jetpack Compose.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Building Screens with Jetpack Compose"
             }
           }
         ]
@@ -165,6 +179,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "password-protection:Lock password protection": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -180,9 +195,9 @@
       "timelines-revamped:Insert Timeline Event (Frontmatter)": false
     }
   },
-  "active": "c2563c038f1f7763",
+  "active": "41b29cad1e6d4125",
   "lastOpenFiles": [
-    "Untitled.md",
+    "Building Screens with Jetpack Compose.md",
     "Untitled 1.md",
     "Untitled.base",
     "Welcome.md"
